@@ -1,5 +1,15 @@
 ## dbmate
 
+## connectiong
+```
+export DATABASE_URL="postgres://devops:password@192.168.232.163:5433/mydb?sslmode=disable"
+root@dev:/mnt/c/Users/NiranjanJannapureddy# dbmate up
+
+dbmate --url "postgres://devops:password@192.168.232.163:5433/mydb?sslmode=disable" up
+Error: could not find migrations directory `./db/migrations`
+
+```
+
 ```
 # dbmate Installation Guide
 
@@ -50,4 +60,8 @@ sudo dnf install -y postgresql
 ```
 
 
+```
+## docker 
+```
+docker run --rm -it --network=host ghcr.io/amacneil/dbmate --version
 ```
